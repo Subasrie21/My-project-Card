@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Project Card</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>My Project Card</h1>
+    <p class="subtitle">Manage your cards with ease</p>
+  </header>
+
+  <main class="container">
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search cards..." oninput="filterCards()" />
+    </div>
+
+    <div class="cards-grid" id="cardsGrid">
+      <div class="card" data-title="Design">
+        <div class="card-icon">🎨</div>
+        <h2 class="card-title">Design</h2>
+        <p class="card-desc">UI/UX design tasks and resources for the project.</p>
+        <span class="card-badge">Active</span>
+      </div>
+      <div class="card" data-title="Development">
+        <div class="card-icon">💻</div>
+        <h2 class="card-title">Development</h2>
+        <p class="card-desc">Backend and frontend development progress.</p>
+        <span class="card-badge badge-warning">In Progress</span>
+      </div>
+      <div class="card" data-title="Testing">
+        <div class="card-icon">🧪</div>
+        <h2 class="card-title">Testing</h2>
+        <p class="card-desc">QA and testing pipelines for all modules.</p>
+        <span class="card-badge badge-danger">Pending</span>
+      </div>
+      <div class="card" data-title="Deployment">
+        <div class="card-icon">🚀</div>
+        <h2 class="card-title">Deployment</h2>
+        <p class="card-desc">CI/CD setup and cloud deployment configuration.</p>
+        <span class="card-badge">Active</span>
+      </div>
+      <div class="card" data-title="Analytics">
+        <div class="card-icon">📊</div>
+        <h2 class="card-title">Analytics</h2>
+        <p class="card-desc">Track usage metrics and performance reports.</p>
+        <span class="card-badge badge-warning">In Progress</span>
+      </div>
+      <div class="card" data-title="Security">
+        <div class="card-icon">🔒</div>
+        <h2 class="card-title">Security</h2>
+        <p class="card-desc">Authentication, authorization, and data protection.</p>
+        <span class="card-badge">Active</span>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>Built with ASP.NET Core &mdash; My Project Card &copy; 2026</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
