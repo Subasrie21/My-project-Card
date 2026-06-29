@@ -85,6 +85,7 @@ public class Program
 
         builder.Services.AddScoped<CardRepository>();
         builder.Services.AddScoped<ChitRepository>();
+        builder.Services.AddScoped<FeedbackRepository>();
         builder.Services.AddScoped<HelperClass>();
         builder.Services.AddScoped<EmailService>();
         builder.Services.AddScoped<JwtService>();
